@@ -1,4 +1,4 @@
-# Align-TAPER: Aligning Multimodal Vision-Language Models with Test-Time Adaptive Personalization for Nuanced Emotion Recognition
+# ALIGN-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition
 
 Official implementation (repository **MM-VLM-TT**): multimodal vision–language alignment with test-time adaptive personalization for nuanced emotion recognition—CLIP-style backbones, prompt tuning, and related adapters on affect- and stress-oriented benchmarks.
 
